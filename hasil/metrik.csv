@@ -1,4 +1,0 @@
-skema,kelas,precision,recall,f1,akurasi,jumlah_uji
-subjek,orang,1.0,1.0,1.0,1.0,60
-subjek,mobil,1.0,1.0,1.0,1.0,60
-subjek,rata-rata,1.0,1.0,1.0,1.0,60
