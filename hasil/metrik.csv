@@ -1,0 +1,4 @@
+skema;kelas;precision;recall;f1;akurasi;jumlah_uji
+subjek;orang;01.00;01.00;01.00;01.00;60
+subjek;mobil;01.00;01.00;01.00;01.00;60
+subjek;rata-rata;01.00;01.00;01.00;01.00;60
